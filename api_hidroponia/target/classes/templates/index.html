@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <meta charset="UTF-8">
+    <title>Proyecto Hidroponía</title>
+
+    <!-- ESTILO DE PAGINA PRINCIPAL -->
+    <style>
+        body {
+            border: 25px solid #00ac48;
+            margin: 0;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .tab {
+            overflow: hidden;
+            background-color: #eafbe7;
+            padding: 10px;
+        }
+        .tab button {
+            background-color: #187600;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .tab button:hover {
+            background-color: #177b01;
+            transform: scale(1.05);
+        }
+        .tabcontent {
+            display: none;
+            padding: 20px;
+            border-radius: 10px;
+            animation: fadeIn 0.5s ease;
+        }
+        @keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+
+        header {
+            background: linear-gradient(90deg, #49e222, #198b00);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover { color: #008100; }
+
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: center; }
+        tr:nth-child(even) { background-color: #f2f2f2; }
+        th { background-color: #177500; color: white; }
+
+        form {
+            background-color: #eafbe7;
+            padding: 20px;
+            border-radius: 12px;
+            width: 400px;
+            margin: 20px auto;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        form input {
+            width: 90%;
+            margin: 10px auto;
+            padding: 10px;
+            border: 1px solid #209f00;
+            border-radius: 6px;
+        }
+        form button {
+            background-color: #23ac01;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        form button:hover { background-color: #188300; }
+
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+        
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Verde Encanto</h1>
+    <p>Bienvenido a mi sitio</p>
+  <nav>
+  <a href="#" class="tablinks" onclick="openTab(event,'inicio')">🏠 Inicio</a>
+  <a href="#" class="tablinks" onclick="openTab(event,'servicios')">⚙️ Servicios</a>
+  <a href="#" class="tablinks" onclick="openTab(event,'plantas')">🌱 Plantas</a>
+  <a href="#" class="tablinks" onclick="openTab(event,'nosotros')">👤 Nosotros</a>
+
+
+</nav>
+
+<!-- MENSAJE DE CONTACTO -->
+<div style="
+    position: fixed;
+    bottom: 85px;
+    right: 20px;
+    background: white;
+    color: #187600;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    max-width: 180px;
+    text-align: center;
+    z-index: 9999;
+">
+    💬 ¿Tienes dudas? <br>
+    <strong>Contáctanos por aquí</strong>
+</div>
+
+
+<!-- 💬 BOTÓN WHATSAPP FLOTANTE -->
+<a href="https://wa.me/+527224615079?text=Hola,%20quiero%20información%20sobre%20hidroponía"
+   target="_blank"
+   style="
+   position: fixed;
+   bottom: 20px;
+   right: 20px;
+   background: #25D366;
+   color: white;
+   padding: 15px 18px;
+   border-radius: 50%;
+   font-size: 26px;
+   text-decoration: none;
+   z-index: 9999;
+   box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+   ">
+   💬
+</a>
+
+
+</header>
+<!-- ✨ INICIO -->
+<div id="inicio" class="tabcontent">
+     <div style="text-align: center;">   <h2>Proposito de la pagina web</h2> </div>
+  
+    <p>Este proyecto tiene como objetivo diseñar y presentar un sistema hidropónico básico que permita comprender cómo funcionan los cultivos sin tierra. A través de esta página web se explica qué es la hidroponía, sus beneficios y su importancia en la agricultura moderna. Además, se incluye un formulario para registrar plantas cultivadas en el sistema y una tabla donde se muestran los registros obtenidos. Nuestro propósito es aprender a organizar, visualizar y administrar la información de un cultivo hidropónico de manera digital y práctica...</p>
+
+    <div style="text-align:center;">
+    <img src="https://gardeningheavn.com/wp-content/uploads/2019/06/Vertical-Hydroponic-Systems-1.jpg" alt="Ejemplo" width="500">
+</div>
+
+
+     <div style="text-align: center;"> <h2>¿Qué es la hidroponía?</h2> </div>
+    
+    <p>La hidroponía es un método de cultivo que no utiliza suelo, sino soluciones nutritivas disueltas en agua para alimentar directamente las raíces de las plantas. 
+        Este sistema permite un control más preciso de nutrientes, agua y condiciones ambientales, lo que lo convierte en una alternativa eficiente y sostenible frente a la agricultura tradicional
+    🌱 En lugar de depender de la tierra, las plantas se desarrollan en medios inertes como arena lavada, perlita o grava, o simplemente en agua enriquecida con minerales. Esto facilita el cultivo en espacios urbanos, zonas con suelos degradados o lugares donde la agricultura convencional no es viable. Además, al optimizar el uso de agua y nutrientes, la hidroponía reduce la necesidad de pesticidas y herbicidas, favoreciendo una producción más limpia y controlada</p>
+     <div style="text-align: center;"> <h2>Importancia de la hidroponia </h2></div>
+    
+    <li>Ahorro de agua: utiliza hasta un 90% menos que los cultivos en suelo, lo que la hace ideal en zonas con escasez hídrica.</li>
+    <li>Producción sostenible: al no depender de la tierra, se puede cultivar en espacios urbanos, techos, invernaderos o lugares con suelos degradados.</li>
+    <li>Cultivo todo el año: al ser un sistema controlado, no depende de las estaciones ni del clima, garantizando cosechas constantes.</li>
+    <li>Reducción de plagas y enfermedades: al eliminar el suelo, se disminuye la exposición a patógenos comunes.</li>
+     <div style="text-align: center;"> <h2>Plantas que se adaptan mejor</h2> </div>
+
+    
+   <div style="text-align: center;">
+    <ul>
+        <p>✓Lechuga</p>
+        <p>✓Espinaca</p>
+        <p>✓Tomate</p>
+        <p>✓Pepino</p>
+        <p>✓Fresas</p>
+    </ul>
+</div>
+
+</div>
+
+<!-- ✨ SERVICIOS -->
+<div id="servicios" class="tabcontent">
+    <h2>⚙️ Servicios</h2>
+    <p>
+        En Verde Encanto ofrecemos formación y asesoría para aprender y practicar la hidroponía, 
+        incluyendo la creación de sistemas hidropónicos verticales. Estos sistemas aprovechan la 
+        altura para cultivar en poco espacio, ideales para balcones, azoteas e invernaderos pequeños.
+    </p>
+
+    <blockquote style="font-style:italic; color:#177b01; text-align:center; margin:20px; font-size:18px;">
+        "Cada planta que cultivamos en vertical es un paso hacia un futuro más verde y sostenible."
+    </blockquote>
+
+    <h3>Beneficios de nuestros servicios</h3>
+    <ul>
+        <li>🌍 Promovemos la agricultura urbana y sostenible.</li>
+        <li>📘 Ofrecemos guías prácticas y talleres presenciales/virtuales.</li>
+        <li>⚙️ Brindamos asesoría técnica para instalación y mantenimiento.</li>
+        <li>🛒 Contamos con kits completos y materiales especializados.</li>
+        <li>🤝 Creamos comunidad para compartir experiencias y soluciones.</li>
+    </ul>
+    <h2>Galería</h2>
+<div style="display:flex; gap:15px; flex-wrap:wrap;">
+  <img src="https://img.freepik.com/fotos-premium/sistema-plantas-hidroponicas-verticales-lechugas-cultivadas_572887-5518.jpg" alt="Ejemplo" width="200">
+  <img src="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1713191847-718o5qdoMaL.jpg?crop=1xw:1.00xh;center,top&resize=980:*" alt="Ejemplo" width="200">
+  <img src="https://nutrienic.com/wp-content/uploads/2024/01/Es-el-cultivo-hidroponico-vertical-mas-sostenible.jpg" alt="Ejemplo" width="200">
+</div>
+
+    <h3>Materiales básicos para un sistema vertical</h3>
+    <ul>
+        <li>Tubos de PVC y conectores</li>
+        <li>Bomba de agua sumergible</li>
+        <li>Tanque de nutrientes</li>
+        <li>Mangueras y válvulas</li>
+        <li>Macetas pequeñas o vasos de cultivo</li>
+        <li>Sustrato inerte (perlita, fibra de coco, lana de roca)</li>
+        <li>Solución nutritiva</li>
+    </ul>
+
+    <h3>Pasos para construirlo</h3>
+    <ol>
+        <li><strong>Diseñar la torre:</strong> Perfora orificios en el PVC para las plantas.</li>
+        <li><strong>Instalar riego:</strong> Conecta la bomba al tanque y lleva el agua a la parte superior.</li>
+        <li><strong>Preparar nutrientes:</strong> Ajusta el pH entre 5.5 y 6.5.</li>
+        <li><strong>Colocar plantas:</strong> Inserta vasos con sustrato y raíces en contacto con la solución.</li>
+        <li><strong>Probar el sistema:</strong> Enciende la bomba y ajusta el flujo.</li>
+    </ol>
+
+    <h3>Consejos útiles</h3>
+    <ul>
+        <li>Elige cultivos de rápido crecimiento como lechugas, hierbas y fresas.</li>
+        <li>Garantiza buena iluminación (solar o LED).</li>
+        <li>Monitorea agua, nutrientes y pH regularmente.</li>
+        <li>Limpia el sistema para evitar obstrucciones.</li>
+<!-- 🎥 VIDEO HIDROPONÍA -->
+<div style="text-align:center; margin:30px;">
+  <h3>Puedes revisar el siguiente video sobre como crearlo</h3>
+    <iframe width="560" height="315"
+        src="https://www.youtube.com/embed/44M8nyi973k"
+        title="Video de Hidroponía"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+    </iframe>
+</div>
+
+
+    </ul>
+    </div> <!-- CIERRA SERVICIOS -->
+
+<!-- ✨ PLANTAS -->
+<div id="plantas" class="tabcontent">
+    <h2>🌱 Registro de Plantas</h2>
+    <style>table {
+    border-collapse: collapse;
+    width: 80%;              /* ancho moderado */
+    margin: 20px auto;       /* centrada */
+    font-size: 13px;         /* texto más pequeño */
+    background-color: #f9fff9;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 3px px;        /* menos espacio interno → cuadros menos largos */
+    text-align: center;
+    line-height: 1.1;        /* altura de línea más compacta */
+}
+
+th {
+    background-color: #2ecc71; /* verde principal */
+    color: white;
+    font-size: 14px;
+}
+
+tr:nth-child(even) {
+    background-color: #eafbe7; /* verde claro */
+}
+
+tr:nth-child(odd) {
+    background-color: #ffffff; /* blanco */
+}
+
+tr:hover {
+    background-color: #d6f5d6; /* verde suave al pasar el mouse */
+    transition: 0.3s;
+}
+
+</style>
+
+
+    <form id="formPlantas" action="/agregar" method="post">
+        <input type="text" name="nombre" placeholder="Nombre" required>
+        <input type="text" name="tipo" placeholder="Tipo de planta" required>
+        <input type="date" name="fechaSiembra" required>
+        <input type="number" name="nivelNutrientes" step="0.1" placeholder="Nutrientes" required>
+        <button type="submit">Guardar</button>
+    </form>
+
+    <h2>Lista de Plantas</h2>
+    <table id="tablaPlantas">
+        
+    <tr>
+        <th>ID</th><th>Nombre</th><th>Tipo</th><th>Fecha</th><th>Nutrientes</th><th>Acciones</th>
+    </tr>
+ <tr th:each="planta, status : ${plantas}">
+    <td th:text="${status.index + 1}"></td> <!-- número consecutivo -->
+    <td th:text="${planta.nombre}"></td>
+    <td th:text="${planta.tipo}"></td>
+    <td th:text="${planta.fechaSiembra}"></td>
+    <td th:text="${planta.nivelNutrientes}"></td>
+    <td>
+       <td>
+
+    <td>
+    
+
+   <td>
+    <button type="button" class="btn-editar" onclick="editarPlanta(this)">
+        ✏️ Editar
+    </button>
+
+    <form th:action="@{/eliminar/{id}(id=${planta.id})}" method="post" style="display:inline;">
+        <button type="submit" class="btn-borrar">
+            🗑️ Borrar
+        </button>
+    </form>
+</td>
+
+    
+</td>
+
+
+</td>
+
+        </form>
+    </td>
+</tr>
+
+</table>
+
+    </table>
+</div>
+  <!-- ✨ NOSOTROS -->
+<section id="nosotros" class="tabcontent">
+    <h2> 👤 Nuestro Equipo</h2>
+
+    <style>
+        .collage {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .item {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            text-align: center;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .item:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+        }
+
+        .item img {
+            width: 100%;
+            height: auto;
+            border-bottom: 2px solid #ddd;
+            transition: transform 0.4s ease;
+        }
+
+        .item:hover img {
+            transform: scale(1.1);
+        }
+
+        .item p {
+            padding: 12px;
+            font-size: 14px;
+            color: #333;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            padding-top: 60px;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.8);
+        }
+
+        .modal-content {
+            margin: auto;
+            display: block;
+            max-width: 80%;
+            border-radius: 10px;
+        }
+
+        .close {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: white;
+            font-size: 40px;
+            cursor: pointer;
+        }
+    </style>
+
+    <div class="collage">
+        <div class="item">
+            <img src="Jaqueline.jpg" alt="Jaqueline" onclick="openModal(this)">
+            <p>Desarrolló el papel de Líder y Desarrolladora</p>
+        </div>
+
+        <div class="item">
+            <img src="Ale.jpg" alt="Ale" onclick="openModal(this)">
+            <p>Cumplió con el papel de Desarrolladora</p>
+        </div>
+
+        <div class="item">
+            <img src="Jacob.jpg" alt="Jacob" onclick="openModal(this)">
+            <p>Desarrolló el papel de Documentador</p>
+        </div>
+
+        <div class="item">
+            <img src="Santiago.jpg" alt="Santiago" onclick="openModal(this)">
+            <p>Asumió el papel de Analista</p>
+        </div>
+
+        <div class="item">
+            <img src="Sergio.jpg" alt="Sergio" onclick="openModal(this)">
+            <p>Asumió el papel de Analista</p>
+        </div>
+
+        <div class="item">
+            <img src="Arturo.jpg" alt="Arturo" onclick="openModal(this)">
+            <p>Desarrolló el papel de Tester</p>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="myModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="imgModal">
+        <div id="caption"></div>
+    </div>
+
+    <script>
+        function openModal(img) {
+            document.getElementById("myModal").style.display = "block";
+            document.getElementById("imgModal").src = img.src;
+            document.getElementById("caption").innerHTML = img.alt;
+        }
+
+        function closeModal() {
+            document.getElementById("myModal").style.display = "none";
+        }
+    </script>
+</section>
+
+  <!-- Modal -->
+  <div id="myModal" class="modal">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img class="modal-content" id="imgModal">
+    <div id="caption"></div>
+  </div>
+
+  <script>
+    function openModal(imgElement) {
+      var modal = document.getElementById("myModal");
+      var modalImg = document.getElementById("imgModal");
+      var captionText = document.getElementById("caption");
+
+      modal.style.display = "block";
+      modalImg.src = imgElement.src;
+      captionText.innerHTML = imgElement.alt;
+    }
+
+    function closeModal() {
+      document.getElementById("myModal").style.display = "none";
+    }
+
+    // Cerrar modal al hacer clic fuera de la imagen
+    window.onclick = function(event) {
+      var modal = document.getElementById("myModal");
+      if (event.target == modal) {
+        modal.style.display = "none";
+      }
+    }
+  </script>
+
+</body>
+
+
+<script>
+function borrarFila(boton) {
+    // Encuentra la fila donde está el botón
+    var fila = boton.parentNode.parentNode;
+    // Elimina la fila de la tabla
+    fila.parentNode.removeChild(fila);
+    
+}
+</script>
+<style>
+    
+</style>
+<script>
+function editarPlanta(boton) {
+    // Obtiene la fila
+    var fila = boton.parentNode.parentNode;
+
+    // Obtiene celdas
+    var nombre = fila.cells[1];
+    var tipo = fila.cells[2];
+    var fecha = fila.cells[3];
+    var nutrientes = fila.cells[4];
+
+    // Cambia a inputs
+    nombre.innerHTML = `<input value="${nombre.innerText}">`;
+    tipo.innerHTML = `<input value="${tipo.innerText}">`;
+    fecha.innerHTML = `<input type="date" value="${fecha.innerText}">`;
+    nutrientes.innerHTML = `<input type="number" step="0.1" value="${nutrientes.innerText}">`;
+
+    // Cambia botón a Guardar
+    boton.innerText = "Guardar";
+    boton.onclick = function () {
+        guardarEdicion(this);
+    };
+}
+
+function guardarEdicion(boton) {
+    var fila = boton.parentNode.parentNode;
+
+    fila.cells[1].innerText = fila.cells[1].querySelector('input').value;
+    fila.cells[2].innerText = fila.cells[2].querySelector('input').value;
+    fila.cells[3].innerText = fila.cells[3].querySelector('input').value;
+    fila.cells[4].innerText = fila.cells[4].querySelector('input').value;
+
+    boton.innerText = "Editar";
+    boton.onclick = function () {
+        editarPlanta(this);
+    };
+}
+</script>
+
+<footer>
+    <h2>📞 Datos de contacto</h2>
+    <p>📧 proyecto.hidroponia@gmail.com</p>
+    <p>📱 +52 7228383321</p>
+    <p>📍 CECYTEM PLANTEL TEJUPILCO</p>
+    <p>© 2025 · Proyecto de Hidroponía</p>
+</footer>
+
+<script>
+    function openTab(evt, tabName) {
+        var tabcontent = document.getElementsByClassName("tabcontent");
+        for (var i = 0; i < tabcontent.length; i++) tabcontent[i].style.display = "none";
+
+        var tablinks = document.getElementsByClassName("tablinks");
+        for (var i = 0; i < tablinks.length; i++)
+            tablinks[i].className = tablinks[i].className.replace(" active", "");
+
+        document.getElementById(tabName).style.display = "block";
+        evt.currentTarget.className += " active";
+    }
+
+    // Mostrar inicio por defecto
+    document.getElementsByClassName("tablinks")[0].click();
+</script>
+
+</body>
+</html>
+
+
